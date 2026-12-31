@@ -1,237 +1,260 @@
 
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12002b,50:4b0082,100:090979&height=200&section=header&text=Sanjana%20Velusamy&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20Engineer%20%7C%20Full-Stack%20Developer&descSize=17&descAlignY=58" width="100%"/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4b0082,100:000000&height=180&section=header&text=Sanjana%20Velusamy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20Engineer%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=55](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:4b0082,100:000000\&height=180\&section=header\&text=Sanjana%20Velusamy\&fontSize=42\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Aspiring%20AI%20Engineer%20%7C%20Full-Stack%20Developer\&descSize=16\&descAlignY=55)"/>
+<br/>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions+%F0%9F%9A%80;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Developing+Full-Stack+Applications+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&pause=1000\&color=9B8CFF\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+Solutions+%F0%9F%9A%80;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Developing+Full-Stack+Applications+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8)" alt="Typing SVG"/>
-\</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=C49AFF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Sanjana+Velusamy+%F0%9F%91%8B;Aspiring+AI+Engineer+%F0%9F%A4%96;Full-Stack+Developer+%F0%9F%92%BB;Building+Intelligent+Solutions+%F0%9F%9A%80" alt="Typing introduction"/>
 
-\<br/>
+<br/><br/>
+<div align="center">
+  <img src="./profile.jpeg"
+       width="190"
+       height="190"
+       style="border-radius:50%; object-fit:cover;"
+       alt="Sanjana Velusamy"/>
+</div>
 
-\<a href="[https://github.com/SanjanaVelusamy19](https://github.com/SanjanaVelusamy19)">
-\<img src="[https://img.shields.io/badge/GitHub-SanjanaVelusamy19-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-SanjanaVelusamy19-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/sanjana-velusamy-aa2087328](https://www.linkedin.com/in/sanjana-velusamy-aa2087328)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
-\<a href="[https://leetcode.com/u/Sanjana_Velusamy19/](https://leetcode.com/u/Sanjana_Velusamy19/)">
-\<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
-\</a>
+<br/><br/>
+
+<a href="https://github.com/SanjanaVelusamy19"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/sanjana-velusamy-aa2087328"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://leetcode.com/u/Sanjana_Velusamy19/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 
 📍 India
 
-\</div>
+</div>
 
 ---
 
-## ✨ About Me
+<h2 align="center">👩‍💻 About Me</h2>
 
-```yaml
-name: Sanjana Velusamy
-role: Aspiring AI Engineer | Full-Stack Developer
-location: India
-interests:
-  - Artificial Intelligence
-  - Machine Learning
-  - Full-Stack Development
-  - Backend Engineering
-  - Building Innovative Solutions
-currently_focused_on: Creating technology that makes an impact
-```
+<div align="center">
 
----
+**Aspiring AI Engineer | Full-Stack Developer**
 
-## 💻 Tech Stack
+Passionate about Artificial Intelligence, Machine Learning and developing innovative full-stack applications.
 
-**Languages**
+</div>
 
-
-
-\
-
-
-**Backend & Databases**
-
-
-
-
-
-\
-
-
-**Artificial Intelligence & Data Science**
-
-
-
-
-
-
-
-\
-
-
-**Frontend & Design**
-
-
-
-
-
-
-\
-
-
-**DevOps & Cloud**
-
-
-
-
-
-
-\
-
+- 🤖 Exploring AI and Machine Learning.
+- 💻 Building full-stack applications.
+- ⚙️ Developing backend systems and APIs.
+- 🚀 Turning innovative ideas into practical solutions.
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">⚡ Tech Stack</h2>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<h3 align="center">Languages</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,java,js,mysql&theme=dark" />
+</div>
 
-### 🔄 Canary Deployment
+<h3 align="center">Backend & Databases</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark"/>
+</div>
 
-**Monitoring & Automated Rollback**
+<h3 align="center">AI & Machine Learning</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</div>
 
-`Docker` `NGINX` `Prometheus` `Grafana`
+<h3 align="center">Frontend & Design</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=html,css,react,figma&theme=dark"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
+</div>
+
+<h3 align="center">DevOps & Cloud</h3>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github&theme=dark"/>
+</div>
+
+---
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🔄 Canary Deployment</h3>
+<p align="center"><b>Monitoring & Automated Rollback</b></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
+</p>
 
 - 90:10 weighted traffic deployment.
 - Real-time deployment monitoring.
 - Automated failure detection and rollback.
 
-🔗 [View Repository](https://github.com/SanjanaVelusamy19/Canary_deployment)
+<p align="center"><a href="https://github.com/SanjanaVelusamy19/Canary_deployment">Explore Repository →</a></p>
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 💰 FinTwitch
-
-**Interactive Financial Learning Platform**
-
-`React` `Node.js` `Express` `MongoDB`
+<h3 align="center">💰 FinTwitch</h3>
+<p align="center"><b>Interactive Financial Learning Platform</b></p>
+<p align="center">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb"/>
+</p>
 
 - Full-stack financial education platform.
 - 8+ REST API endpoints.
 - Interactive budgeting simulations.
 
-🔗 [View Repository](https://github.com/SanjanaVelusamy19/FinTwitch--Main11)
+<p align="center"><a href="https://github.com/SanjanaVelusamy19/FinTwitch--Main11">Explore Repository →</a></p>
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
 
-### 📈 Stock Sense
+<tr>
+<td width="50%" valign="top">
 
-**LSTM-Based Stock Price Prediction with Automated Retraining**
+<h3 align="center">📈 Stock Sense</h3>
+<p align="center"><b>LSTM Stock Price Prediction</b></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/LSTM-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit"/>
+</p>
 
-`Streamlit` `Python` `LSTM` `Machine Learning`
+- LSTM-based stock price prediction.
+- Historical market data forecasting.
+- Automated model retraining.
 
-- Built an LSTM-based model for stock price prediction.
-- Processed historical market data for forecasting.
-- Automated model retraining with updated data.
+<p align="center"><a href="https://github.com/SanjanaVelusamy19/STOCK-SENSE">Explore Repository →</a></p>
 
-🔗 [View Repository](https://github.com/SanjanaVelusamy19/STOCK-SENSE)
+</td>
+<td width="50%" valign="top">
 
-\</td>
-\<td width="50%" valign="top">
+<h3 align="center">🛡️ TRUST</h3>
+<p align="center"><b>Adaptive Intelligent Fintech API Gateway</b></p>
+<p align="center">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens"/>
+</p>
 
-### 🛡️ TRUST
+- Loan eligibility and branch locator services.
+- JWT authentication and API rate limiting.
+- Centralized error handling.
 
-**Adaptive Intelligent Fintech API Gateway**
+<p align="center"><a href="https://github.com/SanjanaVelusamy19/T.R.U.S.T">Explore Repository →</a></p>
 
-`React` `FastAPI` `Python` `JWT` `REST APIs`
-
-- Developed a fintech API gateway with loan eligibility and branch locator services.
-- Implemented JWT authentication and API rate limiting.
-- Integrated centralized error handling for secure API communication.
-
-🔗 [View Repository](https://github.com/SanjanaVelusamy19/T.R.U.S.T)
-
-\</td>
-\</tr>
-\</table>
-
----
-
-## 🏆 Achievements
-
-| Achievement                                  | Recognition                                         |
-| -------------------------------------------- | --------------------------------------------------- |
-| ExploitX – Resilient India AI Hackathon 2026 | 🥇 Winner – CIT Chennai                             |
-| Entrepreneurship Hackathon 2025              | ⭐ Finalist – Top 10 among 2000+ teams, IIT Guwahati |
-| RANE SLD Drive Next Hackathon 2026           | ⭐ Finalist – Top 20 among 1000+ teams               |
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">🏆 Achievements & Recognition</h2>
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=SanjanaVelusamy19&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=SanjanaVelusamy19\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+<img src="https://img.shields.io/badge/🥇_WINNER-ExploitX_2026-FFD700?style=for-the-badge"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SanjanaVelusamy19&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SanjanaVelusamy19\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+**Resilient India AI Hackathon 2026**
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=SanjanaVelusamy19&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SanjanaVelusamy19\&theme=tokyonight\&hide_border=true)"/>
+CIT Chennai
 
-\</div>
+<br/>
+
+<img src="https://img.shields.io/badge/⭐_FINALIST-Entrepreneurship_Hackathon_2025-9370DB?style=for-the-badge"/>
+
+Top 10 among 2000+ teams | IIT Guwahati
+
+<br/>
+
+<img src="https://img.shields.io/badge/⭐_FINALIST-RANE_SLD_Drive_Next_2026-4169E1?style=for-the-badge"/>
+
+Top 20 among 1000+ teams | RANE Industries
+
+</div>
 
 ---
 
-## 🧩 LeetCode Journey
+<h2 align="center">📊 GitHub Analytics</h2>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://leetcode.com/u/Sanjana_Velusamy19/](https://leetcode.com/u/Sanjana_Velusamy19/)">
-\<img src="[https://leetcard.jacoblin.cool/Sanjana_Velusamy19?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/Sanjana_Velusamy19?theme=dark\&font=Fira%20Code\&ext=heatmap)" width="65%" alt="LeetCode Statistics"/>
-\</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanjanaVelusamy19&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjanaVelusamy19&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-\</div>
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=SanjanaVelusamy19&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+
+</div>
 
 ---
 
-## 🖥️ Developer Terminal
+<h2 align="center">🧩 LeetCode Journey</h2>
 
-```bash
-$ whoami
+<div align="center">
 
-Sanjana Velusamy
+<a href="https://leetcode.com/u/Sanjana_Velusamy19/">
+<img width="75%" src="https://leetcard.jacoblin.cool/Sanjana_Velusamy19?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode profile"/>
+</a>
 
-$ cat interests.txt
+</div>
 
-Artificial Intelligence
-Full-Stack Development
-Problem Solving
-Innovative Engineering
+---
 
-$ echo $MISSION
+<h2 align="center">💻 Developer Terminal</h2>
 
-Build. Learn. Innovate. Repeat.
+<div align="center">
+
+```text
+┌──────────────────────────────────────────┐
+│  SANJANA@DEVELOPER ~                     │
+├──────────────────────────────────────────┤
+│  $ whoami                                │
+│  Sanjana Velusamy                        │
+│                                          │
+│  $ interests                             │
+│  AI | ML | Full-Stack | Backend          │
+│                                          │
+│  $ mission                               │
+│  Build. Learn. Innovate. Repeat.          │
+└──────────────────────────────────────────┘
 ```
 
+</div>
+
 ---
 
-## 🤝 Let's Connect
+<h2 align="center">🤝 Let's Connect</h2>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/SanjanaVelusamy19](https://github.com/SanjanaVelusamy19)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/sanjana-velusamy-aa2087328](https://www.linkedin.com/in/sanjana-velusamy-aa2087328)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://leetcode.com/u/Sanjana_Velusamy19/](https://leetcode.com/u/Sanjana_Velusamy19/)"> \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> \</a>
+<a href="https://github.com/SanjanaVelusamy19">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/sanjana-velusamy-aa2087328">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://leetcode.com/u/Sanjana_Velusamy19/">
+<img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
 
-**Thanks for visiting my profile!**
+<br/><br/>
 
-⭐ If you find my work interesting, consider starring my repositories!
+⭐ **Thanks for visiting my GitHub profile!**
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:4b0082,100:090979&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:4b0082,100:090979\&height=110\&section=footer)"/>
+*Keep learning. Keep building. Keep innovating.*
 
-\</div>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:4b0082,100:090979&height=120&section=footer" width="100%"/>

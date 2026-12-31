@@ -8,13 +8,11 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=C49AFF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Sanjana+Velusamy+%F0%9F%91%8B;Aspiring+AI+Engineer+%F0%9F%A4%96;Full-Stack+Developer+%F0%9F%92%BB;Building+Intelligent+Solutions+%F0%9F%9A%80" alt="Typing introduction"/>
 
 <br/><br/>
-<div align="center">
-  <img src="./profile.jpeg"
-       width="190"
-       height="190"
-       style="border-radius:50%; object-fit:cover;"
-       alt="Sanjana Velusamy"/>
-</div>
+<p align="center">
+  <img src="./sanjana-avatar.gif"
+       width="280"
+       alt="Sanjana Velusamy - Animated AI Developer Avatar">
+</p>
 
 <br/><br/>
 

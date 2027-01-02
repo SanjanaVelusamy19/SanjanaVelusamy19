@@ -186,12 +186,6 @@ Top 20 among 1000+ teams | RANE Industries
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SanjanaVelusamy19&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjanaVelusamy19&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<br/><br/>
-
 <img width="75%" src="https://streak-stats.demolab.com?user=SanjanaVelusamy19&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
 </div>

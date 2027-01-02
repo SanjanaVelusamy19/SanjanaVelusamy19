@@ -76,84 +76,78 @@ Passionate about Artificial Intelligence, Machine Learning and developing innova
 </div>
 
 ---
-
 <h2 align="center">🚀 Featured Projects</h2>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🔄 Canary Deployment</h3>
-<p align="center"><b>Monitoring & Automated Rollback</b></p>
-<p align="center">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
-</p>
-
-- 90:10 weighted traffic deployment.
-- Real-time deployment monitoring.
-- Automated failure detection and rollback.
-
-<p align="center"><a href="https://github.com/SanjanaVelusamy19/Canary_deployment">Explore Repository →</a></p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">💰 FinTwitch</h3>
-<p align="center"><b>Interactive Financial Learning Platform</b></p>
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb"/>
-</p>
-
-- Full-stack financial education platform.
-- 8+ REST API endpoints.
-- Interactive budgeting simulations.
-
-<p align="center"><a href="https://github.com/SanjanaVelusamy19/FinTwitch--Main11">Explore Repository →</a></p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">📈 Stock Sense</h3>
-<p align="center"><b>LSTM Stock Price Prediction</b></p>
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
-<img src="https://img.shields.io/badge/LSTM-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit"/>
-</p>
-
-- LSTM-based stock price prediction.
-- Historical market data forecasting.
-- Automated model retraining.
-
-<p align="center"><a href="https://github.com/SanjanaVelusamy19/STOCK-SENSE">Explore Repository →</a></p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🛡️ TRUST</h3>
-<p align="center"><b>Adaptive Intelligent Fintech API Gateway</b></p>
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens"/>
-</p>
-
-- Loan eligibility and branch locator services.
-- JWT authentication and API rate limiting.
-- Centralized error handling.
-
-<p align="center"><a href="https://github.com/SanjanaVelusamy19/T.R.U.S.T">Explore Repository →</a></p>
-
-</td>
-</tr>
+<div align="center">
+<table>
+  <tr>
+    <td valign="top" align="center">
+      <h3>🔄 Canary Deployment</h3>
+      <p><b>Monitoring & Automated Rollback</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+        <img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
+      </p>
+      <ul align="left">
+        <li>90:10 weighted traffic deployment.</li>
+        <li>Real-time deployment monitoring.</li>
+        <li>Automated failure detection and rollback.</li>
+      </ul>
+      <p><a href="https://github.com/SanjanaVelusamy19/Canary_deployment">Explore Repository →</a></p>
+    </td>
+    <td valign="top" align="center">
+      <h3>💰 FinTwitch</h3>
+      <p><b>Interactive Financial Learning Platform</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs"/>
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb"/>
+      </p>
+      <ul align="left">
+        <li>Full-stack financial education platform.</li>
+        <li>8+ REST API endpoints.</li>
+        <li>Interactive budgeting simulations.</li>
+      </ul>
+      <p><a href="https://github.com/SanjanaVelusamy19/FinTwitch--Main11">Explore Repository →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" align="center">
+      <h3>📈 Stock Sense</h3>
+      <p><b>LSTM Stock Price Prediction</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python"/>
+        <img src="https://img.shields.io/badge/LSTM-8A2BE2?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit"/>
+      </p>
+      <ul align="left">
+        <li>LSTM-based stock price prediction.</li>
+        <li>Historical market data forecasting.</li>
+        <li>Automated model retraining.</li>
+      </ul>
+      <p><a href="https://github.com/SanjanaVelusamy19/STOCK-SENSE">Explore Repository →</a></p>
+    </td>
+    <td valign="top" align="center">
+      <h3>🛡️ TRUST</h3>
+      <p><b>Adaptive Intelligent Fintech API Gateway</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi"/>
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens"/>
+      </p>
+      <ul align="left">
+        <li>Loan eligibility and branch locator services.</li>
+        <li>JWT authentication and API rate limiting.</li>
+        <li>Centralized error handling.</li>
+      </ul>
+      <p><a href="https://github.com/SanjanaVelusamy19/T.R.U.S.T">Explore Repository →</a></p>
+    </td>
+  </tr>
 </table>
+</div>
+
+
 
 ---
 
